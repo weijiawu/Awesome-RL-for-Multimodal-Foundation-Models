@@ -382,6 +382,10 @@ We structure this collection along a trajectory of visual RL. This chart ugroups
   <!-- before context is new 23-12-2025 -->
 
 
++ [LensVLM: Selective Context Expansion for Compressed Visual Representation of Text](https://arxiv.org/abs/2605.07019) (May. 2026)
+  [![arXiv](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/abs/2605.07019)
+  [![Star](https://img.shields.io/github/stars/apple-aiml-research/ml-lensvlm.svg?style=social&label=Star)](https://github.com/apple-aiml-research/ml-lensvlm)
+
 + [Learning Only with Images: Visual Reinforcement Learning with Reasoning, Rendering, and Visual Feedback](https://arxiv.org/abs/2507.20766) (Jul. 2025)
   [![arXiv](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/abs/2507.20766)
   [![Star](https://img.shields.io/github/stars/L-O-I/RRVF.svg?style=social&label=Star)](https://github.com/L-O-I/RRVF)
