@@ -310,6 +310,10 @@ We structure this collection along a trajectory of visual RL. This chart ugroups
 ##### Think about Image
 
 
++ [ViRA: Toward Ultra-High-Resolution Visual Agents via Cross-Input Relative Policy Optimization](https://arxiv.org/abs/2611.21605) (Nov. 2026)
+  [![arXiv](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/abs/2611.21605)
+  [![Star](https://img.shields.io/github/stars/huawei-lin/ViRA.svg?style=social&label=Star)](https://github.com/huawei-lin/ViRA)
+
 + [GLM‑4.5V and GLM‑4.1V‑Thinking: Towards Versatile Multimodal Reasoning with Scalable Reinforcement Learning](https://arxiv.org/abs/2507.01006) (Jul. 2025)
   [![arXiv](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/abs/2507.01006)
   [![Star](https://img.shields.io/github/stars/zai-org/GLM-V.svg?style=social&label=Star)](https://github.com/zai-org/GLM-V)
