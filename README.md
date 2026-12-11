@@ -457,6 +457,11 @@ We structure this collection along a trajectory of visual RL. This chart ugroups
 
 #### Video Reasoning with RL for MLLMs
 
++ [Programmatic Multimodal Memory: Learning to Read Long Videos with Code](https://arxiv.org/abs/2611.41408) (Nov. 2026)
+  [![Star](https://img.shields.io/github/stars/Shadow-Weave/PMM.svg?style=social&label=Star)](https://github.com/Shadow-Weave/PMM)
+  [![arXiv](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/abs/2611.41408)
+  [![Website](https://img.shields.io/badge/Website-9cf)](https://shadow-weave.github.io/PMM/)
+
 + [TimeLens2: Generalist Video Temporal Grounding with Multimodal LLMs](https://arxiv.org/abs/2607.17423) (Jul. 2026)
   [![Star](https://img.shields.io/github/stars/MCG-NJU/TimeLens2.svg?style=social&label=Star)](https://github.com/MCG-NJU/TimeLens2)
   [![arXiv](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/abs/2607.17423)
