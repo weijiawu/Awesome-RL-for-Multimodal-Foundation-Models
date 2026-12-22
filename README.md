@@ -382,6 +382,11 @@ We structure this collection along a trajectory of visual RL. This chart ugroups
   <!-- before context is new 23-12-2025 -->
 
 
++ [Ψ-0.6: Adaptive Streams of Thought in a Unified Vision-Language World Model](https://arxiv.org/abs/2610.32177) (Oct. 2026)
+  [![arXiv](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/abs/2610.32177)
+  [![Star](https://img.shields.io/github/stars/neuroailab/psi-0.6.svg?style=social&label=Star)](https://github.com/neuroailab/psi-0.6)
+  [![Website](https://img.shields.io/badge/Website-9cf)](https://neuroailab.github.io/psi-website/blog/psi-0-6.html)
+
 + [Learning Only with Images: Visual Reinforcement Learning with Reasoning, Rendering, and Visual Feedback](https://arxiv.org/abs/2507.20766) (Jul. 2025)
   [![arXiv](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/abs/2507.20766)
   [![Star](https://img.shields.io/github/stars/L-O-I/RRVF.svg?style=social&label=Star)](https://github.com/L-O-I/RRVF)
