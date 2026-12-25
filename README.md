@@ -119,6 +119,12 @@ We structure this collection along a trajectory of visual RL. This chart ugroups
 **Definition**: We refer to conventional RL-based MLLMs as approaches that apply reinforcement learning primarily to align a vision–language backbone with verifiable, task-level rewards, without explicitly modeling multi-step chain-of-thought reasoning.
 
 
++ [Tail-Likelihood Reinforcement Learning](https://arxiv.org/abs/2609.02987) (Sep. 2026)
+  [![arXiv](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/abs/2609.02987)
+  [![Star](https://img.shields.io/github/stars/Zanette-Labs/TailRL.svg?style=social&label=Star)](https://github.com/Zanette-Labs/TailRL)
+  [![Website](https://img.shields.io/badge/Website-9cf)](https://zanette-labs.github.io/TailRL-website/)
+
+
 + [GDPO: Group reward-Decoupled Normalization Policy Optimization for Multi-reward RL Optimization](https://arxiv.org/pdf/2601.05242) (Jan. 2026)
   [![arXiv](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/pdf/2601.05242)
   [![Star](https://img.shields.io/github/stars/NVlabs/GDPO.svg?style=social&label=Star)](https://github.com/NVlabs/GDPO)
